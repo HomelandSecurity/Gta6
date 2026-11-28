@@ -1,0 +1,5 @@
+# Allowlist: track only the VIctory-NVIDIA-main source folder.
+# Everything else in this folder (game files, zips, downloads) stays local.
+/*
+!/.gitignore
+!/VIctory-NVIDIA-main/
